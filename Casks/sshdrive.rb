@@ -1,16 +1,15 @@
 # The cask alecdwm/homebrew-tap publishes as Casks/sshdrive.rb, which is the file name
 # `brew install --cask sshdrive` resolves the token to.
 #
-# This copy is the source of truth for every stanza but the checksum.
-# `scripts/set-version.sh` stamps the `version` line from the repository's VERSION file,
-# and .github/workflows/release.yml writes `version` and the sha256 of the DMG it has just
-# notarized into the copy it pushes to the tap. A DMG's hash cannot exist before the DMG,
-# so the `sha256` here is a placeholder of zeros that no download matches: this file is not
-# an installable cask, and the tap's copy is the one Homebrew reads.
+# packaging/cask/sshdrive.rb in alecdwm/sshdrive is the source of truth for every stanza
+# but the checksum. `scripts/set-version.sh` stamps its `version` line from the VERSION
+# file, and its `sha256` is a placeholder of zeros, because a DMG's hash cannot exist
+# before the DMG. .github/workflows/release.yml writes the version and the sha256 of the
+# notarized DMG into the copy it pushes to the tap, the one Homebrew reads.
 
 cask "sshdrive" do
-  version "0.1.18"
-  sha256 "3ab1457ad84e0d5e0eea46e8e260435e566945804679e9460607889bc3d5a98c"
+  version "0.1.19"
+  sha256 "11d8c1bad9da0092a1b9192b39113d4478dc1c6cb3c9c69065cfcd83fa5b4bac"
 
   url "https://github.com/alecdwm/sshdrive/releases/download/v#{version}/SSH-Drive-#{version}.dmg"
   name "SSH Drive"
