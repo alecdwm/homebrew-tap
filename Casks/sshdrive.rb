@@ -8,8 +8,8 @@
 # notarized DMG into the copy it pushes to the tap, the one Homebrew reads.
 
 cask "sshdrive" do
-  version "0.1.19"
-  sha256 "11d8c1bad9da0092a1b9192b39113d4478dc1c6cb3c9c69065cfcd83fa5b4bac"
+  version "0.1.20"
+  sha256 "3e54fe979ef4a5f32b15a8ec4e7943163760a31d96060167be1ee69fdb01244d"
 
   url "https://github.com/alecdwm/sshdrive/releases/download/v#{version}/SSH-Drive-#{version}.dmg"
   name "SSH Drive"
